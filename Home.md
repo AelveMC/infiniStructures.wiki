@@ -22,7 +22,7 @@ Use the dark_prismarine portal to access the overworld-structure dimension.
 
 Use the crying_obsidian portal to access the nether-structure dimension. 
 
-In both dimensions, use a regular obsidian nether portal to return.
+In both dimensions, use a regular obsidian nether portal to return. One will be created for you when you enter the dimension.
 
 # Setup
 1. Build the frame like you would a normal nether portal.
