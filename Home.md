@@ -19,6 +19,7 @@ However,
 ## Dimensions
 Use the dark_prismarine portal to access the overworld-structure dimension. 
 - The dimension is mostly ocean covered in a layer of villages. Certain structures like desert temples spawn underwater (because why not). Note that pillager outposts don't spawn due to the large amount of villages.
+
 Use the crying_obsidian portal to access the nether-structure dimension. 
 
 In both dimensions, use a regular obsidian nether portal to return.
